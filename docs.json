@@ -130,7 +130,6 @@
   },
   "contextual": {
     "options": [
-      "copy",
       "download-pdf"
     ],
     "display": "toc"
