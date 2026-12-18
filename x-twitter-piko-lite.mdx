@@ -42,22 +42,15 @@ Login normally by typing your username and password, don't use Google Button
 
 <Tabs>
 <Tab title="New X" icon="square-x-twitter" iconType="solid">
-    <Note>
-      Not all features from legacy X/Twitter applied on this version (you can read on list patch under download button)
-    </Note>
-
   <Columns cols={2}>
     <Column>
-        <Card title="v12.48.1-prod.01" icon="file-download" iconType="solid" horizontal href="https://drive.google.com/drive/folders/15xAriE051ounvimkUm-7bx_2-D6CqpAg?usp=drive_link">
+        <Card title="v12.48.1-prod.01" icon="file-download" iconType="solid" horizontal cta="Download" href="https://drive.google.com/drive/folders/15xAriE051ounvimkUm-7bx_2-D6CqpAg?usp=drive_link">
+        <Badge color="success" size="inline" type="color" shape="pill" icon="clock" iconType="solid">07 December 2026</Badge>
           Download
         </Card>
-
-        <Badge color="green" shape="pill" stroke icon="clock" iconType="solid">Last update: 07 December 2026</Badge>
     </Column>
-      <Column>
-      </Column>
-    </Columns>
-    <Accordion title="Changelogs" defaultOpen icon="list-check">
+  </Columns>
+    <Accordion title="Changelogs" icon="list-check">
       - 🆕 Update base v12.48.1-prod.01
       - 🆕 Patch-v3.12.0.mpp
       - 🆕 Enable from patch
@@ -66,22 +59,19 @@ Login normally by typing your username and password, don't use Google Button
     </Accordion>
   </Tab>
   <Tab title="Legacy X" icon="square-twitter" iconType="solid">
+  <Badge color="warning" size="inline" type="color" shape="pill" icon="ban">Legacy X is no longer supported, please use New X</Badge>
     <Columns cols={2}>
       <Column>
-        <Card title="v12.19.1-release.0" icon="file-download" iconType="solid" horizontal href="https://www.mediafire.com/folder/mucszr6aqj94i/X_Piko_Lite">
-          Download
+        <Card title="v12.19.1-release.0" icon="file-download" iconType="solid" horizontal cta="Download" href="https://www.mediafire.com/folder/mucszr6aqj94i/X_Piko_Lite">
+        <Badge color="success" size="inline" type="color" shape="pill" icon="clock" iconType="solid">5 October 2026</Badge>
         </Card>
-
-        <Badge color="green" shape="pill" stroke icon="clock" iconType="solid">Last update: 05 October 2026</Badge>
-      </Column>
-      <Column>
       </Column>
     </Columns>
 
-    <Accordion title="Changelogs" defaultOpen icon="list-check" iconType="solid">
+  <Accordion title="Changelogs" icon="list-check" iconType="solid">
       - Update file v3
       - [Update patch v3.10.0-dev.11](https://github.com/crimera/piko/releases/tag/v3.10.0-dev.11)
-    </Accordion>
+   </Accordion>
   </Tab>
 </Tabs>
 
